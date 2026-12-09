@@ -6,6 +6,7 @@ Jupyter notebook projects covering exploratory data analysis, data preprocessing
 
 | Project | Methods | Results |
 |---|---|---|
+| [Fashion MNIST CNN](CNN/main.ipynb) | Pandas, NumPy, perceptron, dense ANN, convolutional neural network, dropout | CNN reached **98.89% accuracy** |
 | [Emotion Classification](Emotions%20Classification/main.ipynb) (**[Live Demo](https://emotions-classifier-nlp.streamlit.app/)**) | TF-IDF, Logistic Regression | **84.13% accuracy** |
 | [Heart Disease](Heart%20Disease/heart.ipynb) (**[Live Demo](https://heart-disease-predictor-knn.streamlit.app/)**) | EDA, zero-value mean imputation, one-hot encoding, StandardScaler, Logistic Regression, KNN, Gaussian Naive Bayes, Decision Tree, SVM | **85.33% accuracy** (KNN, deployed), 86.41% (Logistic Regression), 85.87% (SVM), 84.78% (Naive Bayes), 80.98% (Decision Tree) |
 | [Insurance Charges](Insurance%20Price/insurance.ipynb) | Pandas, Seaborn, data cleaning, feature engineering, scaling, chi-square testing | In progress |
@@ -18,5 +19,4 @@ Jupyter notebook projects covering exploratory data analysis, data preprocessing
 
 ## Tools
 
-Python, Jupyter, NumPy, pandas, Matplotlib, Seaborn, scikit-learn, XGBoost, and SciPy.
-
+Python, Jupyter, NumPy, pandas, Matplotlib, Seaborn, scikit-learn, TensorFlow/Keras, XGBoost, SciPy, NLTK, Streamlit, and joblib.
